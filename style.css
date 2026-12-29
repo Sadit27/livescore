@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  color: #eee;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.dot {
+  color: #00e676;
+}
+
+.league-tabs, .section-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.tab, .sec-tab {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+  background: #1e1e1e;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.tab.active, .sec-tab.active {
+  background: #00e676;
+  color: #000;
+  font-weight: 700;
+}
+
+.section-tabs {
+  margin-top: 0.75rem;
+}
+
+#content {
+  margin-top: 1.5rem;
+}
+
+.loading {
+  color: #555;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+/* Matches */
+.match-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.match-date {
+  font-size: 0.75rem;
+  color: #555;
+  min-width: 80px;
+}
+
+.match-teams {
+  flex: 1;
+  text-align: center;
+}
+
+.teams {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.score {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #00e676;
+  margin-top: 0.2rem;
+}
+
+.status {
+  font-size: 0.7rem;
+  color: #888;
+  margin-top: 0.2rem;
+}
+
+.status.live {
+  color: #ff5252;
+  font-weight: 700;
+}
+
+/* Standings */
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.standings-table th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  color: #555;
+  font-weight: 600;
+  border-bottom: 1px solid #222;
+}
+
+.standings-table td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.standings-table tr:hover td {
+  background: #1a1a1a;
+}
+
+.pos {
+  color: #555;
+  width: 30px;
+}
+
+.team-name {
+  font-weight: 600;
+}
+
+.pts {
+  color: #00e676;
+  font-weight: 700;
+}
+
+.error-msg {
+  color: #ff5252;
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
